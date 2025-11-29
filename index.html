@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>task.kareem.rady - Ultimate Version</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">TASK.K.R</div>
+    <div class="nav-buttons">
+      <button id="faqBtn">المساعدة</button>
+      <button id="supportBtn">ادعمنا</button>
+      <button id="modeToggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>مرحبًا بك في موقع المهام اليومي - النسخة Ultimate</h1>
+    <p id="motivation"></p>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section class="todo-section">
+    <h2>قائمة المهام اليومية</h2>
+    <div class="todo-inputs">
+      <input type="text" id="taskInput" placeholder="اكتب المهمة هنا...">
+      <input type="time" id="taskTime">
+      <select id="taskPriority">
+        <option value="normal">عادية</option>
+        <option value="important">هامة</option>
+        <option value="urgent">عاجلة</option>
+      </select>
+      <button id="addTaskBtn">إضافة المهمة</button>
+    </div>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faqSection">
+    <h2>الأسئلة الشائعة</h2>
+    <div class="faq-container" id="faqContainer">
+      <button class="faq-toggle">❯ كيف يعمل الموقع؟</button>
+      <div class="faq-answer">يمكنك إضافة مهامك اليومية، ضبط وقتها وأهميتها، وسيتم حفظها على المتصفح.</div>
+
+      <button class="faq-toggle">❯ هل يمكنني استخدام الوضع الليلي؟</button>
+      <div class="faq-answer">نعم، يمكنك الضغط على زر 🌙 لتبديل الوضع بين النهار والليل.</div>
+
+      <button class="faq-toggle">❯ هل يدعم الموقع الأجهزة المختلفة؟</button>
+      <div class="faq-answer">نعم، الموقع متجاوب مع جميع الأجهزة من كمبيوتر وهواتف وتابلت.</div>
+    </div>
+  </section>
+
+  <!-- Support Section -->
+  <section class="support-section" id="supportSection">
+    <h2>ادعمنا</h2>
+    <p>يمكنك الدعم مادي أو معنوي أو من خلال نصيحة:</p>
+    <div class="support-buttons">
+      <a href="https://wa.me/201014830579" target="_blank">واتساب</a>
+      <button>معنوي</button>
+      <button>نصيحة</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 task.kareem.rady | جميع الحقوق محفوظة
+  </footer>
+
+  <audio id="notificationSound" src="notification.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color:#f0f0f0; color:#111; direction:rtl; transition: background 0.3s, color 0.3s; min-height:100vh; }
+
+/* Navbar */
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:15px 25px; background:rgba(255,255,255,0.95); backdrop-filter:blur(5px); position:sticky; top:0; z-index:10; border-bottom:1px solid #ddd; }
+.navbar .logo { font-weight:700; font-size:18px; }
+.nav-buttons button { margin-left:10px; padding:6px 12px; border:none; border-radius:6px; cursor:pointer; background:#667eea; color:#fff; transition: all 0.2s ease; }
+.nav-buttons button:hover { transform:scale(1.05); background:#5563c1; }
+
+/* Hero Section */
+.hero { text-align:center; padding:100px 20px; } 
+.hero h1 { margin-bottom:12px; font-size:28px; }
+.hero p { font-size:16px; color:#555; }
+
+/* To-Do List Section */
+.todo-section { padding:80px 20px; max-width:700px; margin:0 auto; }
+.todo-section h2 { margin-bottom:20px; font-size:22px; }
+.todo-inputs { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; }
+.todo-inputs input, .todo-inputs select, .todo-inputs button { padding:10px; border-radius:8px; border:1px solid #ccc; transition: all 0.2s ease; }
+.todo-inputs input:focus, .todo-inputs select:focus { outline:none; border-color:#667eea; }
+.todo-inputs button { background-color:#667eea; color:#fff; border:none; cursor:pointer; }
+.todo-inputs button:hover { transform:scale(1.05); background:#5563c1; }
+
+#taskList { list-style:none; margin-top:10px; }
+#taskList li { padding:12px; margin-bottom:10px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; transition: all 0.2s ease; color:#111; }
+#taskList li.completed { text-decoration:line-through; color:#888; }
+#taskList li.normal { background:#fff; }
+#taskList li.important { background:#ffeaa7; }
+#taskList li.urgent { background:#fab1a0; }
+#taskList li.upcoming { border:2px solid #f39c12; } 
+#taskList li button { margin-left:6px; border:none; border-radius:6px; padding:5px 8px; cursor:pointer; transition: all 0.2s ease; }
+#taskList li button.completeBtn { background:#4caf50; color:#fff; }
+#taskList li button.completeBtn:hover { background:#3e8e41; transform:scale(1.1); }
+#taskList li button.deleteBtn { background:#f44336; color:#fff; }
+#taskList li button.deleteBtn:hover { background:#c9302c; transform:scale(1.1); }
+
+/* FAQ Section */
+.faq-section { padding:80px 20px; max-width:700px; margin:80px auto; }
+.faq-section h2 { margin-bottom:20px; font-size:22px; }
+.faq-toggle { width:100%; text-align:right; padding:12px; background:#fff; border:none; cursor:pointer; border-radius:8px; margin-bottom:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition: all 0.2s ease; }
+.faq-toggle:hover { transform:scale(1.02); background:#667eea; color:#fff; }
+.faq-answer { display:none; padding:10px 10px 10px 0; background:#f9f9f9; border-radius:8px; margin-bottom:15px; transition: all 0.3s ease; color:#111; }
+
+/* Support Section */
+.support-section { padding:80px 20px; text-align:center; background:#fff; margin:80px 20px; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.1); }
+.support-section h2 { margin-bottom:20px; font-size:22px; }
+.support-buttons a, .support-buttons button { margin:6px; padding:10px 16px; border-radius:8px; text-decoration:none; border:none; cursor:pointer; background:#667eea; color:#fff; transition: all 0.2s ease; }
+.support-buttons a:hover, .support-buttons button:hover { background:#5563c1; transform:scale(1.05); }
+
+/* Footer */
+footer { text-align:center; padding:40px 0 20px 0; font-size:14px; color:#666; }
+
+/* Dark Mode */
+.dark-mode { background:#121212; color:#eee; }
+.dark-mode .navbar { background:rgba(30,30,30,0.95); border-bottom:1px solid #333; }
+.dark-mode .todo-section, .dark-mode .faq-section, .dark-mode .support-section { background:#1e1e1e; color:#eee; }
+.dark-mode input, .dark-mode select, .dark-mode button { background:#333; color:#eee; border:1px solid #555; }
+.dark-mode #taskList li { background:#2c2c2c; color:#eee; }
+.dark-mode #taskList li.completed { background:#3a3a3a; color:#bbb; text-decoration:line-through; }
+.dark-mode #taskList li.upcoming { border:2px solid #f39c12; }
+.dark-mode .faq-answer { background:#2c2c2c; color:#eee; }
+.dark-mode .faq-toggle { background:#2c2c2c; color:#eee; }
